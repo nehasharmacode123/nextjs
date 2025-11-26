@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Route group
 
-## Getting Started
+🎯 When should YOU use parallel routes?
+Beginner-friendly use cases:
 
-First, run the development server:
+✅ Use @modal when:
+You want a popup/modal but don’t want page refresh
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Example: product details popup, login popup
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+✅ Use @analytics when:
+You want a sidebar loaded separately
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Example: notifications, chat, ads, analytics
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+These allow parts of the UI to render separately and without refreshing main content.
 
-## Learn More
+.
 
-To learn more about Next.js, take a look at the following resources:
+🧠 What is @modal in the simplest way?
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+👉 It is just a folder that allows a modal (popup) to open using a URL — without changing your main page.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+📌 Why do we use it? (Very easy explanation)
 
-## Deploy on Vercel
+Without @modal:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If you open a popup page → the main page goes away
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+You lose scroll position
+
+UI refreshes
+
+You feel like you went to another page
+
+With @modal:
+
+The main page stays visible
+
+Only the popup shows
+
+No refresh
+
+Better user experience
+
+
+
+
+
